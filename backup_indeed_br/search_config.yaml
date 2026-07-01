@@ -1,0 +1,75 @@
+positions:
+  - Marketing Digital
+  - Analista de Marketing
+  - Assistente de Marketing
+  - Especialista em Marketing Digital
+  - Gestor de Trafego Pago
+  - Analista de Performance
+  - Growth Marketing
+  - Social Media
+  - Copywriter
+  - CRM Marketing
+  - Marketing Automation
+
+remote: false
+hybrid: true
+onsite: true
+
+experience_level:
+  internship: false
+  entry: true
+  associate: true
+  mid_senior_level: true
+  director: false
+  executive: false
+
+job_types:
+  full_time: true
+  contract: true
+  part_time: true
+  temporary: false
+  volunteer: false
+  internship: false
+  other: false
+
+date:
+  all_time: false
+  month: false
+  week: true
+  24_hours: false
+
+locations:
+  - Fortaleza
+  - Fortaleza, CE
+  - Ceara
+  - Ceara, Brasil
+  - Remoto
+
+apply_once_at_company: true
+
+company_blacklist: []
+
+title_blacklist:
+  - intern
+  - internship
+  - director
+  - head
+  - senior director
+  - vp
+  - vice president
+  - engenharia
+  - developer
+  - software engineer
+  - programador
+
+location_blacklist:
+  - United States
+  - USA
+  - US
+  - Estados Unidos
+  - Canada
+  - Canada
+  - Europe
+  - Europa
+  - Worldwide
+  - Global
